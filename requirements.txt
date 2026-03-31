@@ -1,0 +1,34 @@
+# ═══════════════════════════════════════════════════════
+# SafeCheck AI - Python Dependencies
+# Install with: pip install -r requirements.txt
+# ═══════════════════════════════════════════════════════
+
+# ── Core API Framework ──────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+pydantic==2.7.1
+pydantic-settings==2.3.1
+
+# ── HTTP client (for future URL checking) ───────────────
+httpx==0.27.0
+requests==2.32.3
+
+# ── Testing ─────────────────────────────────────────────
+pytest==8.2.2
+pytest-asyncio==0.23.7
+httpx==0.27.0            # also used by TestClient
+
+# ── Utilities ───────────────────────────────────────────
+python-dotenv==1.0.1
+python-multipart==0.0.9  # for form data support
+
+# ── Future ML (uncomment when ready) ────────────────────
+# scikit-learn==1.5.0
+# pandas==2.2.2
+# numpy==1.26.4
+# joblib==1.4.2
+
+# ── Future NLP (uncomment when ready) ───────────────────
+# spacy==3.7.4
+# transformers==4.41.2
+# torch==2.3.1
